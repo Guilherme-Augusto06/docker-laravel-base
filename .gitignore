@@ -1,0 +1,5 @@
+# .gitignore
+.env
+.envExample
+data/sales-performance-ia/redis/dump.rdb
+data/**/redis/dump.rdb
